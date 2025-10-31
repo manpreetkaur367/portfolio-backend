@@ -1,0 +1,12 @@
+Server running on port 5000
+SyntaxError: Unexpected token 'n', "name:CLI" is not valid JSON
+    at JSON.parse (<anonymous>)
+    at createStrictSyntaxError (/home/sama/Desktop/project _9/server/node_modules/body-parser/lib/types/json.js:169:10)
+    at parse (/home/sama/Desktop/project _9/server/node_modules/body-parser/lib/types/json.js:86:15)
+    at /home/sama/Desktop/project _9/server/node_modules/body-parser/lib/read.js:128:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    at invokeCallback (/home/sama/Desktop/project _9/server/node_modules/raw-body/index.js:238:16)
+    at done (/home/sama/Desktop/project _9/server/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/home/sama/Desktop/project _9/server/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:524:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
